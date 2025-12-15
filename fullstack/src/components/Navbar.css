@@ -1,0 +1,9 @@
+.Navbar{
+    background-color: rgb(132, 197, 232);
+}
+ul{
+    display: flex;
+    list-style: none;
+    justify-content: space-around;
+}
+
